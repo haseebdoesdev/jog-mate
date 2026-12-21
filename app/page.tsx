@@ -5,7 +5,7 @@ export default function Home() {
     <>
       <section className="track">
         <div className="wrap">
-          <h1>Find a jogging partner who keeps your pace</h1>
+          <h1>Find your next jogging partner</h1>
           <Link href="/joggers" className="button">
             Find partners
           </Link>
