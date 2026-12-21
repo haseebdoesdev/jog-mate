@@ -1,0 +1,11 @@
+[
+  { "id": "ayesha", "name": "Ayesha", "area": "City Park", "time": "Early morning", "pace": 360, "distance": 5, "note": "Training for a first 10 km race and glad of company on the hills." },
+  { "id": "bilal", "name": "Bilal", "area": "Lakeside", "time": "Evening", "pace": 330, "distance": 8, "note": "Runs the full lake loop after work, three days a week." },
+  { "id": "clara", "name": "Clara", "area": "City Park", "time": "Evening", "pace": 390, "distance": 4, "note": "Prefers easy, chatty runs with a stretch at the end." },
+  { "id": "daniel", "name": "Daniel", "area": "University", "time": "Lunch break", "pace": 300, "distance": 6, "note": "Fits a quick campus run between lectures." },
+  { "id": "fatima", "name": "Fatima", "area": "Riverside", "time": "Early morning", "pace": 420, "distance": 3, "note": "Back to jogging after a long break and building up slowly." },
+  { "id": "hamza", "name": "Hamza", "area": "Old Town", "time": "Late night", "pace": 270, "distance": 10, "note": "Likes long runs when the streets are quiet." },
+  { "id": "mei", "name": "Mei", "area": "Lakeside", "time": "Early morning", "pace": 450, "distance": 3, "note": "New to running and follows a walk and jog plan." },
+  { "id": "omar", "name": "Omar", "area": "University", "time": "Evening", "pace": 360, "distance": 5, "note": "Does steady laps of the campus track." },
+  { "id": "sofia", "name": "Sofia", "area": "Riverside", "time": "Evening", "pace": 300, "distance": 7, "note": "Enjoys tempo runs along the river path." }
+]

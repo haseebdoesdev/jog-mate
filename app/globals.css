@@ -1,0 +1,225 @@
+:root {
+  --track: #1b4fa8;
+  --ink: #14213a;
+  --muted: #52607a;
+  --ground: #e9eef6;
+  --hi-vis: #d9f24b;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font-body), sans-serif;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+.brand,
+.pace {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  max-width: 24ch;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: var(--track);
+  font-weight: 600;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.site-header,
+.site-footer {
+  color: #fff;
+  background: var(--ink);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  padding-block: 0.75rem;
+}
+
+.site-footer .wrap {
+  padding-block: 1rem;
+}
+
+.site-header a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-header a:hover {
+  color: var(--hi-vis);
+}
+
+.brand {
+  font-size: 1.75rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  padding: 0.5rem 0;
+}
+
+.site-header :focus-visible,
+.track :focus-visible {
+  outline-color: var(--hi-vis);
+}
+
+/* Running track: lane lines along the bottom edge. */
+.track {
+  color: #fff;
+  padding-bottom: 3.5rem;
+  background:
+    repeating-linear-gradient(to top, transparent 0 14px, rgb(255 255 255 / 0.55) 14px 16px) bottom /
+      100% 48px no-repeat,
+    var(--track);
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  color: var(--ink);
+  background: var(--hi-vis);
+  text-decoration: none;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.lead {
+  font-size: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.note {
+  color: var(--muted);
+  margin: 0.35rem 0 1.5rem;
+}
+
+.rules {
+  margin: 1rem 0 1rem 1.25rem;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+select {
+  width: 100%;
+  height: 3rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+}
+
+.bibs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+/* Race bib: the four dots are the safety-pin holes. */
+.bib {
+  --hole: radial-gradient(circle, var(--ground) 4px, transparent 4.5px);
+  padding: 1.75rem 1.5rem;
+  border-radius: 6px;
+  background:
+    var(--hole) 6px 6px / 12px 12px no-repeat,
+    var(--hole) calc(100% - 6px) 6px / 12px 12px no-repeat,
+    var(--hole) 6px calc(100% - 6px) / 12px 12px no-repeat,
+    var(--hole) calc(100% - 6px) calc(100% - 6px) / 12px 12px no-repeat,
+    #fff;
+}
+
+.profile {
+  max-width: 34rem;
+  margin-top: 1rem;
+}
+
+.bib-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.match {
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  background: var(--hi-vis);
+}
+
+.pace {
+  font-size: 4.5rem;
+  color: var(--track);
+  margin: 0.25rem 0 0.5rem;
+}
+
+.pace span {
+  font-size: 1.25rem;
+}
